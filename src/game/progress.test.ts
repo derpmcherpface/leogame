@@ -36,4 +36,15 @@ describe("RunProgress", () => {
     progress.unlock("glide");
     expect(progress.canFinish()).toBe(true);
   });
+
+  it("restores a run from a persisted snapshot", () => {
+    const progress = new RunProgress({
+      abilities: ["doubleJump", "glide"],
+      foods: ["cavern-berry-1", "cavern-berry-2"],
+      checkpoint: { x: 2250, y: 390 }
+    });
+    expect(progress.hasAbility("doubleJump")).toBe(true);
+    expect(progress.hasFood("cavern-berry-2")).toBe(true);
+    expect(progress.checkpoint).toEqual({ x: 2250, y: 390 });
+  });
 });

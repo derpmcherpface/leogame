@@ -114,4 +114,27 @@ export function createTextures(scene: Phaser.Scene): void {
     rect(g, 0xff8636, 5, 2, 25, 13);
     rect(g, 0xffdc58, 11, 5, 18, 7);
   });
+  texture(scene, "boss", 96, 104, (g) => {
+    rect(g, 0x2a163f, 10, 22, 76, 74);
+    rect(g, 0x6d347f, 14, 25, 68, 67);
+    rect(g, 0x9d4e9e, 22, 15, 52, 54);
+    rect(g, 0xf2d1a0, 26, 43, 47, 30);
+    rect(g, 0xffffff, 29, 30, 12, 12);
+    rect(g, 0xffffff, 57, 30, 12, 12);
+    rect(g, 0x2a163f, 34, 34, 5, 6);
+    rect(g, 0x2a163f, 59, 34, 5, 6);
+    rect(g, 0xf4b942, 20, 5, 56, 13);
+    rect(g, 0xf4b942, 29, 0, 10, 12);
+    rect(g, 0xf4b942, 58, 0, 10, 12);
+    rect(g, 0xe84a4f, 44, 3, 10, 10);
+    rect(g, 0x4a265c, 1, 45, 18, 13);
+    rect(g, 0x4a265c, 78, 45, 18, 13);
+    rect(g, 0x2a163f, 18, 89, 22, 13);
+    rect(g, 0x2a163f, 57, 89, 22, 13);
+  });
+  texture(scene, "sugar-shot", 22, 22, (g) => {
+    rect(g, 0x5b286d, 2, 2, 18, 18);
+    rect(g, 0xf26aa4, 4, 4, 14, 14);
+    rect(g, 0xffd0e4, 7, 5, 6, 6);
+  });
 }

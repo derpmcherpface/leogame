@@ -18,6 +18,14 @@ export class RunProgress {
   private readonly foodSet = new Set<string>();
   checkpoint: Checkpoint = { x: 120, y: 390 };
 
+  constructor(snapshot?: Partial<ProgressSnapshot>) {
+    snapshot?.abilities?.forEach((ability) => {
+      if (ALL_ABILITIES.includes(ability)) this.abilitySet.add(ability);
+    });
+    snapshot?.foods?.forEach((food) => this.foodSet.add(food));
+    if (snapshot?.checkpoint) this.checkpoint = { ...snapshot.checkpoint };
+  }
+
   unlock(ability: Ability): boolean {
     const wasLocked = !this.abilitySet.has(ability);
     this.abilitySet.add(ability);
