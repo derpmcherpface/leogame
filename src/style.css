@@ -1,4 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@700;900&display=swap");
+@import "@fontsource/nunito/latin-700.css";
+@import "@fontsource/nunito/latin-900.css";
+@import "@fontsource/press-start-2p/latin-400.css";
 
 :root {
   color-scheme: dark;

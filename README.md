@@ -27,3 +27,25 @@ In the final encounter, dodge the Sugar Baron's projectiles and hit him six time
 npm test
 npm run build
 ```
+
+## Windows desktop builds
+
+The desktop edition uses Electron and stores progress in the same browser
+`localStorage` format as the web build.
+
+```bash
+npm run app
+npm run dist:win
+```
+
+`npm run app` builds and opens the production desktop app. `npm run dist:win`
+creates an assisted NSIS installer and a portable executable in `release/`.
+The Windows packaging command must run on Windows (or Linux with Wine).
+
+GitHub Actions also builds both executables. Run the **Windows build** workflow
+manually for test artifacts, or push a tag matching the `package.json` version,
+such as `v1.0.0`, to attach them to a GitHub Release.
+
+Friend/testing releases are unsigned, so Windows SmartScreen may identify them
+as unrecognized apps. Future signed builds can provide `WINDOWS_CSC_LINK` and
+`WINDOWS_CSC_KEY_PASSWORD` repository secrets.
